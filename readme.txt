@@ -4,7 +4,7 @@ Tags: webp, image optimization, media library, icc, photography
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.4.0
+Stable tag: 1.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -29,7 +29,7 @@ Choose SmartBeaver Import in the WordPress admin sidebar, then select or drop im
 
 1. The SmartBeaver Import sidebar entry and settings for WebP size, quality, and parallel uploads.
 2. A completed import with the original size, the imported size, and a link to the media attachment.
-3. Per-image upload progress and the server processing stage.
+3. Per-image upload progress and the time elapsed since the upload finished.
 
 == Performance ==
 
@@ -44,6 +44,9 @@ Image conversion adapted from SmartBeaver (https://github.com/herrMartin/smartbe
 The bundled sRGB-v2-magic.icc is from Compact ICC Profiles by saucecontrol (https://github.com/saucecontrol/Compact-ICC-Profiles), released under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
 
 == Changelog ==
+
+= 1.4.1 =
+* Show elapsed waiting time for each image after its upload finishes.
 
 = 1.4.0 =
 * Show byte-based upload progress for each image, followed by a separate server processing indicator.

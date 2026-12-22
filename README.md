@@ -17,9 +17,9 @@ SmartBeaver Import is a standalone WordPress plugin for photographers who want s
 
 ## Upload progress
 
-Each image shows its own upload percentage. After transfer, an animated bar indicates that WordPress is processing the image. When the import finishes, the file sizes and link to the media attachment appear.
+Each image shows its own upload percentage. After transfer, an animated bar and timer show how long the browser has been waiting for WordPress to process the image. When the import finishes, the file sizes and link to the media attachment appear.
 
-![One image being processed by WordPress while another image is 13 percent uploaded](assets/screenshot-3.png)
+![One image showing the time since upload finished while another image is still uploading](assets/screenshot-3.png)
 
 ## Image processing
 

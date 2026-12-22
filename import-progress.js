@@ -68,6 +68,7 @@
     function uploadWithProgress(job, body, bar) {
         return new Promise((resolve, reject) => {
             const xhr = new XMLHttpRequest();
+            let processingTimer;
             xhr.upload.addEventListener('progress', (event) => {
                 if (!event.lengthComputable || !event.total) {
                     bar.removeAttribute('value');
@@ -81,7 +82,22 @@
                 job.status.textContent = messages.processing;
                 bar.removeAttribute('value');
                 bar.setAttribute('aria-label', job.file.name + ' · ' + messages.processing);
+                if (!messages.processingTime) {
+                    return;
+                }
+                const started = performance.now();
+                const time = document.createElement('span');
+                time.className = 'fwi-processing-time';
+                const updateTime = () => {
+                    const seconds = Math.floor((performance.now() - started) / 1000);
+                    const duration = Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0');
+                    time.textContent = messages.processingTime.replace('%s', duration);
+                };
+                job.status.append(' · ', time);
+                updateTime();
+                processingTimer = setInterval(updateTime, 1000);
             });
+            xhr.addEventListener('loadend', () => clearInterval(processingTimer));
             xhr.addEventListener('load', () => resolve(xhr));
             for (const event of ['error', 'abort', 'timeout']) {
                 xhr.addEventListener(event, reject);

@@ -1,8 +1,11 @@
 msgid ""
-msgstr "Project-Id-Version: SmartBeaver Import 1.4.0\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: SmartBeaver Import 1.4.1\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%1$d of %2$d processed"
 msgstr "%1$d von %2$d verarbeitet"
+
+msgid "%s since upload finished"
+msgstr "%s seit Upload-Ende"
 
 msgid "%s%% larger"
 msgstr "%s %% größer"

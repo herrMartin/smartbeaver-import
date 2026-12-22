@@ -108,6 +108,11 @@
     accent-color: #2271b1;
 }
 
+.fwi-processing-time {
+    font-variant-numeric: tabular-nums;
+    color: #50575e;
+}
+
 .fwi .fwi-error {
     color: #b32d2e;
 }
