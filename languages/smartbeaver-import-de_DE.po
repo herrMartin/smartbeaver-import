@@ -1,0 +1,191 @@
+msgid ""
+msgstr "Project-Id-Version: SmartBeaver Import 1.3.0\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "%1$d of %2$d processed"
+msgstr "%1$d von %2$d verarbeitet"
+
+msgid "%s%% larger"
+msgstr "%s %% größer"
+
+msgid "%s%% smaller"
+msgstr "%s %% kleiner"
+
+msgid "0% change"
+msgstr "0 % Änderung"
+
+msgid "Animated PNG imported in source format."
+msgstr "Animiertes PNG im Originalformat importiert."
+
+msgid "Auto"
+msgstr "Auto"
+
+msgid "Auto starts with one upload and uses two only when the server reports sufficient CPU and memory. You can also choose a fixed number."
+msgstr "Auto startet mit einem Upload und nutzt zwei, wenn der Server genügend CPU und Arbeitsspeicher meldet. Du kannst auch eine feste Anzahl wählen."
+
+msgid "Auto: %d at a time"
+msgstr "Auto: %d gleichzeitig"
+
+msgid "Available on this server: GD with WebP."
+msgstr "Auf diesem Server verfügbar: GD mit WebP."
+
+msgid "Available on this server: Imagick with WebP."
+msgstr "Auf diesem Server verfügbar: Imagick mit WebP."
+
+msgid "Balanced"
+msgstr "Ausgewogen"
+
+msgid "Change unavailable"
+msgstr "Änderung nicht verfügbar"
+
+msgid "Choose an image to upload."
+msgstr "Wähle ein Bild zum Hochladen aus."
+
+msgid "Color profiles on import"
+msgstr "Farbprofile beim Import"
+
+msgid "Could not create a Media Library entry."
+msgstr "Der Mediathek-Eintrag konnte nicht angelegt werden."
+
+msgid "Donate with PayPal"
+msgstr "Mit PayPal spenden"
+
+msgid "Drop images here or choose files"
+msgstr "Bilder hier ablegen oder Dateien auswählen"
+
+msgid "Encoding effort (Imagick)"
+msgstr "Kodieraufwand (Imagick)"
+
+msgid "Fast"
+msgstr "Schnell"
+
+msgid "Fewer steps and clear help where you need it in the plugin."
+msgstr "Kürzere Wege und verständliche Hilfen direkt im Plugin."
+
+msgid "File size also depends on pixel dimensions, image detail, and transparency. Higher encoding effort takes longer and can make the file smaller at the same quality."
+msgstr "Die Dateigröße hängt auch von den Pixelmaßen, den Bilddetails und der Transparenz ab. Ein höherer Kodieraufwand dauert länger und kann die Datei bei gleicher Qualität verkleinern."
+
+msgid "Higher compression effort"
+msgstr "Höherer Kompressionsaufwand"
+
+msgid "I have been building WordPress websites professionally for over ten years. Along the way, I have learned where everyday workflows get stuck, which steps can be simplified, and what helps images and galleries load faster. That experience is built into SmartBeaver."
+msgstr "Seit über zehn Jahren entwickle ich beruflich WordPress-Websites. Dabei sehe ich immer wieder, wo es im Alltag hakt, welche Arbeitsschritte sich vereinfachen lassen und was Bilder und Galerien schneller laden lässt. Diese Erfahrung steckt in SmartBeaver."
+
+msgid "If SmartBeaver saves you time, a voluntary donation helps me keep improving it and make working with photos in WordPress even easier."
+msgstr "Wenn dir SmartBeaver Zeit spart, hilft mir deine freiwillige Spende, das Plugin weiterzuentwickeln und den Alltag mit Fotos in WordPress noch einfacher zu machen."
+
+msgid "Import could not be confirmed. Check the Media Library before retrying."
+msgstr "Der Import konnte nicht bestätigt werden. Prüfe vor einem erneuten Versuch die Mediathek."
+
+msgid "Import images"
+msgstr "Bilder importieren"
+
+msgid "Import images into the WordPress Media Library. JPEG and PNG are converted to WebP when their colors can be handled safely."
+msgstr "Importiere Bilder direkt in die WordPress-Mediathek. JPEG und PNG werden in WebP umgewandelt, wenn sich ihre Farben sicher verarbeiten lassen."
+
+msgid "Import settings"
+msgstr "Importeinstellungen"
+
+msgid "Import starts as soon as you choose or drop images."
+msgstr "Der Import startet, sobald du Bilder auswählst oder hier ablegst."
+
+msgid "Imported as WebP."
+msgstr "Als WebP importiert."
+
+msgid "Imported as WebP. Embedded RGB profile retained. Previews were skipped to preserve the profile."
+msgstr "Als WebP mit eingebettetem RGB-Profil importiert. Zum Schutz des Profils wurden keine Vorschaubilder erzeugt."
+
+msgid "Imported as WebP. ICC profile converted to sRGB."
+msgstr "Als WebP importiert. ICC-Profil nach sRGB konvertiert."
+
+msgid "Imported in source format."
+msgstr "Im Originalformat importiert."
+
+msgid "Imported in source format. Color or profile could not be converted safely. Previews were skipped."
+msgstr "Im Originalformat importiert. Die Farben ließen sich nicht sicher konvertieren. Vorschaubilder wurden übersprungen."
+
+msgid "Imported. The source file was kept because image metadata could not be generated."
+msgstr "Importiert. Die Originaldatei wurde aufbewahrt, weil WordPress keine Bildmetadaten erzeugen konnte."
+
+msgid "Improve photography tools"
+msgstr "Fotowerkzeuge ausbauen"
+
+msgid "Input: %1$s · Result: %2$s · %3$s"
+msgstr "Eingang: %1$s · Ergebnis: %2$s · %3$s"
+
+msgid "Make everyday tasks easier"
+msgstr "Die Bedienung vereinfachen"
+
+msgid "Maximum WebP height (px)"
+msgstr "Maximale WebP-Höhe (px)"
+
+msgid "Maximum file size: %s per image."
+msgstr "Maximale Dateigröße pro Bild: %s."
+
+msgid "More time for your photos."
+msgstr "Mehr Zeit für deine Fotos."
+
+msgid "New features for imports, galleries, and image optimization."
+msgstr "Neue Funktionen für Import, Galerien und Bildoptimierung."
+
+msgid "Open Media Library"
+msgstr "Mediathek öffnen"
+
+msgid "Parallel uploads"
+msgstr "Parallele Uploads"
+
+msgid "Queued"
+msgstr "Wartet auf den Import"
+
+msgid "SmartBeaver Import"
+msgstr "SmartBeaver Import"
+
+msgid "SmartBeaver on GitHub"
+msgstr "SmartBeaver auf GitHub"
+
+msgid "Support SmartBeaver"
+msgstr "SmartBeaver unterstützen"
+
+msgid "Supporters feed busy beavers."
+msgstr "Unterstützer füttern fleißige Biber."
+
+msgid "Test updates carefully"
+msgstr "Updates sorgfältig testen"
+
+msgid "This importer requires JavaScript."
+msgstr "Dieser Importer benötigt JavaScript."
+
+msgid "This server has no supported WebP encoder. Images are imported in their source formats."
+msgstr "Auf diesem Server ist kein unterstützter WebP-Encoder verfügbar. Bilder werden im Originalformat importiert."
+
+msgid "This site does not allow any of the supported image formats."
+msgstr "Diese Website erlaubt keines der unterstützten Bildformate."
+
+msgid "Time for bug fixes and testing with new WordPress versions."
+msgstr "Zeit für Fehlerbehebungen und Tests mit neuen WordPress-Versionen."
+
+msgid "Uploading and processing…"
+msgstr "Wird hochgeladen und verarbeitet …"
+
+msgid "WebP encoding unavailable for this image. Imported in source format."
+msgstr "Für dieses Bild stand keine WebP-Kodierung zur Verfügung. Im Originalformat importiert."
+
+msgid "WebP quality"
+msgstr "WebP-Qualität"
+
+msgid "WebP uploads are disabled on this site. Imported in source format."
+msgstr "WebP-Uploads sind für diese Website deaktiviert. Im Originalformat importiert."
+
+msgid "With GD, a JPEG can be imported as WebP with its original RGB profile. If the colors cannot be handled safely, the image is saved in its source format."
+msgstr "Mit GD kann ein JPEG als WebP mit seinem ursprünglichen RGB-Profil importiert werden. Wenn sich die Farben nicht sicher verarbeiten lassen, wird das Bild im Originalformat gespeichert."
+
+msgid "With Imagick, the importer detects supported embedded ICC profiles in JPEG and PNG, converts the colors to sRGB, and embeds the sRGB profile in the WebP file. This also applies to CMYK JPEGs with a usable profile."
+msgstr "Mit Imagick erkennt der Importer unterstützte eingebettete ICC-Profile in JPEG und PNG, rechnet die Farben nach sRGB um und bettet das sRGB-Profil in die WebP-Datei ein. Das gilt auch für CMYK-JPEGs mit nutzbarem Profil."
+
+msgid "You are not authorized to import images. Reload the page and sign in again."
+msgstr "Du hast keine Berechtigung für den Bildimport. Lade die Seite neu und melde dich erneut an."
+
+msgid "unavailable"
+msgstr "nicht verfügbar"
+
+msgid "€10, €25, €100, or any amount you choose on PayPal."
+msgstr "10 €, 25 €, 100 € oder ein eigener Betrag. Den Betrag wählst du bei PayPal."

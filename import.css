@@ -1,0 +1,164 @@
+.fwi {
+    max-width: 860px;
+}
+
+.fwi h1.fwi-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.fwi-brand img {
+    border-radius: 50%;
+}
+
+.fwi fieldset {
+    padding: 14px 0 18px;
+}
+
+.fwi legend {
+    font-weight: 600;
+}
+
+.fwi-settings {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 18px 24px;
+}
+
+.fwi-settings label,
+.fwi-drop label {
+    display: grid;
+    align-content: start;
+    justify-items: start;
+    gap: 6px;
+}
+
+.fwi-slider {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px 12px;
+    align-content: start;
+}
+
+.fwi-slider input {
+    grid-column: 1 / -1;
+    width: 100%;
+    margin: 0;
+    accent-color: #2271b1;
+    min-height: 28px;
+}
+
+.fwi-slider-value {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.fwi-slider-ticks {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+    color: #50575e;
+    font-size: 12px;
+}
+
+.fwi-drop {
+    display: grid;
+    justify-items: start;
+    gap: 8px;
+    padding: 24px;
+    background: #fff;
+    border: 2px dashed #8c8f94;
+    border-radius: 4px;
+}
+
+.fwi-drop.is-dragging {
+    border-color: #2271b1;
+    background: #f0f6fc;
+}
+
+.fwi-drop label {
+    font-weight: 600;
+}
+
+.fwi-drop .description {
+    margin: 0;
+}
+
+.fwi #fwi-results {
+    list-style: disc outside;
+    padding-inline-start: 1.4em;
+    overflow-wrap: anywhere;
+}
+
+.fwi-size-stats {
+    display: block;
+    margin-top: 2px;
+    color: #50575e;
+    font-variant-numeric: tabular-nums;
+}
+
+.fwi .fwi-error {
+    color: #b32d2e;
+}
+
+.fwi-color-info {
+    margin-top: 24px;
+    padding: 16px 20px;
+    border: 1px solid #a7c7df;
+    border-inline-start: 4px solid #2271b1;
+    border-radius: 6px;
+    background: #edf6fc;
+    color: #15354c;
+}
+
+.fwi-color-info h2 {
+    margin: 0 0 8px;
+    color: inherit;
+}
+
+.fwi-color-info .fwi-color-status {
+    margin-bottom: 0;
+    font-weight: 600;
+}
+
+.fwi-support {
+    --line: #dcdcde;
+    --soft: #50575e;
+    margin-top: 20px;
+    padding: clamp(16px, 3vw, 30px);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.fwi-support h2 {
+    margin-top: 0;
+}
+
+@media (max-width: 480px) {
+    .fwi .fwi-support .sb-support-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .fwi-support .sb-support-intro img {
+        grid-row: 1;
+    }
+}
+
+.fwi-support .sb-support-donate .dashicons{display:inline-grid;place-items:center;flex:none;width:16px;height:16px;font-size:16px;line-height:1;color:#b4145e}
+.fwi-support .sb-support-donate .dashicons::before{display:block;line-height:1}
+.fwi-support .sb-support-intro{display:grid;grid-template-columns:1fr auto;align-items:center;gap:clamp(12px,3vw,34px);padding:clamp(16px,3vw,30px);border:1px solid #e8cc8d;border-radius:14px;background:linear-gradient(112deg,#fff9e9,#ffebba)}
+.fwi-support .sb-support-intro h3{margin:0 0 8px;font-size:clamp(19px,2.6vw,29px);line-height:1.2}
+.fwi-support .sb-support-intro p{margin:0;color:#59421e;max-width:65ch}
+.fwi-support .sb-support-intro p+p{margin-top:12px}
+.fwi-support .sb-support-intro img{width:clamp(60px,10vw,112px);height:auto;padding:6px;border-radius:50%;background:#fffaf0;box-shadow:0 4px 12px #9b692830}
+.fwi-support .sb-support-reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;list-style:none;padding:0;margin:16px 0}
+.fwi-support .sb-support-reasons li{display:grid;align-content:start;gap:3px;padding:12px 14px;margin:0;border:1px solid var(--line);border-radius:8px;color:var(--soft)}
+.fwi-support .sb-support-actions p{margin-block:0 12px}
+.fwi-support .sb-support-actions>div{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+.fwi-support .button.sb-support-donate{display:inline-flex;align-items:center;gap:8px;min-height:44px;background:#ffe5a0;border-color:#b78121;color:#4b320e}
+.fwi-support .button.sb-support-donate:hover{background:#ffd775;border-color:#8f5c13}
+.fwi-support .sb-support-thanks{margin-top:20px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:#754d1a}
