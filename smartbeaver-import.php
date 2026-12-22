@@ -2,7 +2,7 @@
 /**
  * Plugin Name: SmartBeaver Import
  * Description: Import photos into the Media Library as color-managed WebP files.
- * Version: 1.3.1
+ * Version: 1.4.0
  * Requires at least: 6.6
  * Requires PHP: 8.0
  * Text Domain: smartbeaver-import
@@ -47,17 +47,19 @@ add_action('admin_menu', static function () {
         if ($hook !== $screen) {
             return;
         }
-        wp_enqueue_style(SLUG, plugins_url('import.css', __FILE__), ['dashicons'], '1.3.0');
+        wp_enqueue_style(SLUG, plugins_url('import.css', __FILE__), ['dashicons'], '1.4.0');
         if (show_support()) {
             return;
         }
-        wp_enqueue_script(SLUG, plugins_url('import-on-select.js', __FILE__), [], '1.3.0', true);
+        wp_enqueue_script(SLUG, plugins_url('import-progress.js', __FILE__), [], '1.4.0', true);
         wp_localize_script(SLUG, 'smartBeaverImport', [
             'url' => admin_url('admin-ajax.php'),
             'action' => AJAX,
             'nonce' => wp_create_nonce(AJAX),
             'queued' => __('Queued', 'smartbeaver-import'),
-            'working' => __('Uploading and processing…', 'smartbeaver-import'),
+            'uploading' => __('Uploading…', 'smartbeaver-import'),
+            'uploadPercent' => __('Uploading… %d%%', 'smartbeaver-import'),
+            'processing' => __('Upload complete. Server is processing the image…', 'smartbeaver-import'),
             'failed' => __('Import could not be confirmed. Check the Media Library before retrying.', 'smartbeaver-import'),
             'progress' => __('%1$d of %2$d processed', 'smartbeaver-import'),
             'autoParallel' => __('Auto: %d at a time', 'smartbeaver-import'),

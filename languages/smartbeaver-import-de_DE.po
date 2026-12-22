@@ -1,5 +1,5 @@
 msgid ""
-msgstr "Project-Id-Version: SmartBeaver Import 1.3.0\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: SmartBeaver Import 1.4.0\nLanguage: de_DE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%1$d of %2$d processed"
 msgstr "%1$d von %2$d verarbeitet"
@@ -163,8 +163,14 @@ msgstr "Diese Website erlaubt keines der unterstützten Bildformate."
 msgid "Time for bug fixes and testing with new WordPress versions."
 msgstr "Zeit für Fehlerbehebungen und Tests mit neuen WordPress-Versionen."
 
-msgid "Uploading and processing…"
-msgstr "Wird hochgeladen und verarbeitet …"
+msgid "Upload complete. Server is processing the image…"
+msgstr "Upload abgeschlossen. Der Server verarbeitet das Bild …"
+
+msgid "Uploading…"
+msgstr "Wird hochgeladen …"
+
+msgid "Uploading… %d%%"
+msgstr "Wird hochgeladen … %d %%"
 
 msgid "WebP encoding unavailable for this image. Imported in source format."
 msgstr "Für dieses Bild stand keine WebP-Kodierung zur Verfügung. Im Originalformat importiert."

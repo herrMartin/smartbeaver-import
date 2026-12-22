@@ -65,8 +65,41 @@
         select(event.dataTransfer.files);
     });
 
+    function uploadWithProgress(job, body, bar) {
+        return new Promise((resolve, reject) => {
+            const xhr = new XMLHttpRequest();
+            xhr.upload.addEventListener('progress', (event) => {
+                if (!event.lengthComputable || !event.total) {
+                    bar.removeAttribute('value');
+                    return;
+                }
+                const percent = Math.floor(event.loaded / event.total * 100);
+                bar.value = percent;
+                job.status.textContent = messages.uploadPercent.replace('%d', percent).replace('%%', '%');
+            });
+            xhr.upload.addEventListener('load', () => {
+                job.status.textContent = messages.processing;
+                bar.removeAttribute('value');
+                bar.setAttribute('aria-label', job.file.name + ' · ' + messages.processing);
+            });
+            xhr.addEventListener('load', () => resolve(xhr));
+            for (const event of ['error', 'abort', 'timeout']) {
+                xhr.addEventListener(event, reject);
+            }
+            xhr.open('POST', messages.url);
+            xhr.responseType = 'json';
+            xhr.send(body);
+        });
+    }
+
     async function upload(job, settings) {
-        job.status.textContent = messages.working;
+        const bar = document.createElement('progress');
+        bar.className = 'fwi-file-progress';
+        bar.max = 100;
+        bar.value = 0;
+        bar.setAttribute('aria-label', job.file.name + ' · ' + messages.uploading);
+        job.status.textContent = messages.uploading;
+        job.status.after(bar);
         try {
             const body = new FormData();
             body.set('action', messages.action);
@@ -75,10 +108,10 @@
             for (const [name, value] of settings) {
                 body.set(name, value);
             }
-            const response = await fetch(messages.url, { method: 'POST', credentials: 'same-origin', body });
-            const result = await response.json();
-            if (!response.ok || !result.success) {
-                job.status.textContent = result.data?.message || messages.failed;
+            const xhr = await uploadWithProgress(job, body, bar);
+            const result = xhr.response;
+            if (xhr.status < 200 || xhr.status >= 300 || !result?.success) {
+                job.status.textContent = result?.data?.message || messages.failed;
                 job.status.classList.add('fwi-error');
                 return 0;
             }
@@ -98,6 +131,8 @@
             job.status.textContent = messages.failed;
             job.status.classList.add('fwi-error');
             return 0;
+        } finally {
+            bar.remove();
         }
     }
 

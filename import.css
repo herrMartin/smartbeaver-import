@@ -100,6 +100,14 @@
     font-variant-numeric: tabular-nums;
 }
 
+.fwi-file-progress {
+    display: block;
+    width: min(100%, 22rem);
+    height: 12px;
+    margin: 4px 0 10px;
+    accent-color: #2271b1;
+}
+
 .fwi .fwi-error {
     color: #b32d2e;
 }

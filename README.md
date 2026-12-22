@@ -15,6 +15,12 @@ SmartBeaver Import is a standalone WordPress plugin for photographers who want s
 
 ![Completed example upload showing the original size, the imported size and the link to the media attachment](assets/screenshot-2.png)
 
+## Upload progress
+
+Each image shows its own upload percentage. After transfer, an animated bar indicates that WordPress is processing the image. When the import finishes, the file sizes and link to the media attachment appear.
+
+![One image being processed by WordPress while another image is 13 percent uploaded](assets/screenshot-3.png)
+
 ## Image processing
 
 - Imagick with WebP and ICC support converts supported embedded color profiles to sRGB and embeds the resulting profile. This includes CMYK JPEGs with a usable profile.
